@@ -1,2 +1,2 @@
-pypdf==6.21.2
+pypdf==7.2.0
 pikepdf==9.8.1
